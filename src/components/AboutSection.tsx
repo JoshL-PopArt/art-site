@@ -9,7 +9,7 @@ export default function AboutSection() {
       </h2>
       <div className="max-w-[60ch] text-[18px] leading-[1.6]">
         <p className="mb-4">
-          I am a self-taught painter working in oil on canvas. My abstract style is built on shape and color combinations that give the viewer a sense of depth and perspective in a colorful environment. My goal is to create art that makes people feel happier.
+          I am a self-taught painter working in oil on canvas. My abstract style is built on shape and color combinations that give the viewer a sense of depth and perspective in a colorful environment. My goal is to create art that gives people a sense of joy and whimsy.
         </p>
         <p className="mb-4">
           My work is inspired by nature, but not necessarily reflective of actual objects found in nature or the

@@ -23,9 +23,11 @@ export default function AboutSection() {
           My goal is to create pieces that leave viewers with a positive feeling, or at least a feeling other than
           repulsion. I plan to continue painting for as long as I am allowed to do so.
         </p>
-        <div className="mt-6 grid aspect-[4/5] w-[min(100%,280px)] place-items-center bg-line text-sm text-soft">
-          Artist photo
-        </div>
+        <img
+          src="/images/artist.jpg"
+          alt="Portrait of the artist"
+          className="mt-6 aspect-[4/5] w-[min(100%,280px)] object-cover"
+        />
       </div>
     </section>
   );

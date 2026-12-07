@@ -11,15 +11,6 @@ export default function AboutSection() {
         <p className="mb-4">
           I am a self-taught painter working in oil on canvas. My abstract style is built on shape and color combinations that give the viewer a sense of depth and perspective in a colorful environment. My goal is to create art that gives people a sense of joy and whimsy.
         </p>
-        <p className="mb-4">
-          My work is inspired by nature, but not necessarily reflective of actual objects found in nature or the
-          man-made world (because I am unable to do that). I view art as a means for people to experience the same
-          subject, while each &ldquo;seeing&rdquo; different things and having different emotions.
-        </p>
-        <p className="mb-4">
-          My goal is to create pieces that leave viewers with a positive feeling, or at least a feeling other than
-          repulsion. I plan to continue painting for as long as I am allowed to do so.
-        </p>
         <img
           src="images/artist.jpg"
           alt="Portrait of the artist"

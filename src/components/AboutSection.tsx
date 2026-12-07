@@ -21,7 +21,7 @@ export default function AboutSection() {
           repulsion. I plan to continue painting for as long as I am allowed to do so.
         </p>
         <img
-          src="/images/artist.jpg"
+          src="images/artist.jpg"
           alt="Portrait of the artist"
           className="mt-6 aspect-[4/5] w-[min(100%,280px)] object-cover"
         />
